@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"/>
+  <title>Animal Runner (HTML5)</title>
+  <link rel="icon" href="assets/icon.png"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="ui">
+    <div id="topbar">
+      <div class="logo">🐾 Animal Runner</div>
+      <div class="stats"><span id="meters">0m</span> • <span id="coins">0</span> 💰 • x<span id="mult">1</span></div>
+    </div>
+    <div id="menu" class="panel">
+      <h1>Animal Runner</h1>
+      <p class="sub">One‑tap gravity‑flip runner • bright candy palette</p>
+      <div class="row">
+        <button class="mascot" data-id="Dog">🐶 Dog</button>
+        <button class="mascot" data-id="Cat">🐱 Cat</button>
+        <button class="mascot" data-id="Pigeon">🐦 Pigeon</button>
+      </div>
+      <div class="row">
+        <select id="biome">
+          <option value="day">Day City</option>
+          <option value="night">Night City</option>
+          <option value="neon">Neon Arcade</option>
+        </select>
+      </div>
+      <button id="play">Play (tap/click to flip)</button>
+      <p class="tiny">Tip: thread tight gaps to build a near‑miss multiplier. You always keep coins.</p>
+    </div>
+    <div id="results" class="panel hidden">
+      <h2>Run Summary</h2>
+      <div class="summary">
+        <div><b>Distance</b> <span id="rMeters">0m</span></div>
+        <div><b>Coins</b> <span id="rCoins">0</span></div>
+        <div><b>Best</b> <span id="best">0m</span></div>
+      </div>
+      <div class="row">
+        <button id="again">Run Again</button>
+        <button id="menuBtn">Back to Menu</button>
+      </div>
+    </div>
+  </div>
+  <canvas id="game" width="900" height="600"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>
